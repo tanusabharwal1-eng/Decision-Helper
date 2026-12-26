@@ -1,7 +1,6 @@
 # Decision Helper 🤖
 
-<<<<<<< HEAD
-<<<<<<< HEAD
+
 **An AI-powered decision-support application that helps users explore possibilities, compare options, and make more informed decisions.**
 
 Decision Helper combines Artificial Intelligence, rule-based analysis, and structured decision evaluation to help users understand different outcomes before making a choice.

@@ -1,6 +1,7 @@
 # Decision Helper 🤖
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 **An AI-powered decision-support application that helps users explore possibilities, compare options, and make more informed decisions.**
 
 Decision Helper combines Artificial Intelligence, rule-based analysis, and structured decision evaluation to help users understand different outcomes before making a choice.
@@ -34,132 +35,110 @@ Decision Helper combines Artificial Intelligence, rule-based analysis, and struc
 The application follows a multi-service architecture.
 =======
 ### AI-Powered Decision Support System
+=======
+**An AI-powered decision-support application that helps people explore possibilities, compare alternatives, and make more informed decisions.**
+>>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956
 
-Decision Helper is an AI-powered decision-support application designed to help users explore possibilities, compare alternatives, and make more informed personal and professional decisions.
+Decision Helper is a hybrid AI-powered application designed to simplify complex personal and professional decisions. It uses AI-generated possibilities, structured analysis, rule-based evaluation, and visual decision flowcharts to help users understand different paths before making a choice.
 
-It combines Artificial Intelligence, rule-based analysis, machine learning concepts, and full-stack software development in one application.
+The goal is not to make decisions on behalf of users, but to help them think through their options with greater clarity.
 
 ---
 
-## 📸 Application Preview
+## 📸 Application Screenshots
 
-*Screenshots of the application will be added here.*
+### Dashboard
+![Dashboard](docs/screenshots/Dashboard.png)
 
-| Dashboard | Create Decision |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Create Decision](docs/screenshots/create-decision.png) |
+### Create a Decision
+![Create Decision](docs/screenshots/create-decision.png)
 
-| Explore Possibilities | Decision Flowchart |
-|---|---|
-| ![Possibilities](docs/screenshots/possibilities.png) | ![Flowchart](docs/screenshots/flowchart.png) |
+### AI-Generated Possibilities
+![AI-Generated Possibilities](docs/screenshots/possibilities.png)
 
-| Decision History | Authentication |
-|---|---|
-| ![History](docs/screenshots/history.png) | ![Authentication](docs/screenshots/authentication.png) |
+### Decision Flowchart
+![Decision Flowchart](docs/screenshots/flowchart.png)
 
+### Decision History
+![Decision History](docs/screenshots/history.png)
+
+### User Authentication
+![User Authentication](docs/screenshots/authentication.png)
+
+---
 
 ## ✨ Key Features
 
-- **AI-Powered Possibilities:** Generate different possibilities based on a user's decision.
-- **Explore Options:** Examine multiple alternatives with detailed descriptions.
-- **Advantages and Disadvantages:** Understand the potential benefits and drawbacks of each option.
-- **Risk Analysis:** Identify possible risks and requirements.
-- **Decision Evaluation:** Compare alternatives using rule-based weighted criteria.
-- **Interactive Flowcharts:** Visualize decision paths and relationships.
-- **Decision History:** Access previously created decisions.
-- **User Authentication:** Individual user accounts and authentication.
-- **Local AI Integration:** Generate possibilities using a locally hosted language model.
+- **AI-Powered Possibilities:** Generates different possibilities based on a user's decision and description.
+- **Decision Exploration:** Helps users explore multiple personal and professional paths.
+- **Structured Decision Analysis:** Uses rule-based and weighted criteria to support comparison.
+- **Visual Decision Flowcharts:** Represents decision paths through interactive flowcharts.
+- **Decision History:** Keeps a record of previous decisions.
+- **User Authentication:** Provides individual user accounts.
+- **Hybrid Architecture:** Combines Java backend services with a Python-based AI service.
+- **Privacy-Oriented Design:** Uses user-specific records and authentication mechanisms.
+
+---
+
+## 🧠 AI Implementation
+
+Decision Helper combines different approaches to provide decision support.
+
+### 1. Local Generative AI
+
+Uses **Qwen 2.5 1.5B** through Ollama to generate possible alternatives from user-provided decision descriptions.
+
+The AI response can include:
+- Understanding of the decision
+- Possible alternatives
+- Advantages and disadvantages
+- Requirements and risks
+- Additional considerations
+- Questions users should consider
+
+### 2. Rule-Based Decision Analysis
+
+Uses weighted criteria and structured evaluation to support comparisons between alternatives.
+
+### 3. Experimental Machine Learning
+
+Includes a Random Forest demonstration classifier using synthetic data.
+
+**Important:** The experimental classifier is not validated for real-world decision prediction. AI-generated suggestions and analytical results are informational and should not be treated as guaranteed outcomes.
 
 ---
 
 ## 🏗️ System Architecture
 
-Decision Helper follows a multi-service architecture.
+The application follows a multi-service architecture.
 
-```text
-             USER
-               |
-               v
-        REACT FRONTEND
-            (Vite)
-               |
-               v
-        JAVA BACKEND
-        (Spring Boot)
-          /       \
-         v         v
-       MySQL    PYTHON AI
-      Database   SERVICE
-                (FastAPI)
-                    |
-                    v
-                  Ollama
-                    |
-                    v
-                 Qwen 2.5
-                  1.5B
-```
-
-### Technology Stack
-
-| Component | Technologies |
-|---|---|
-| Frontend | React, JavaScript, Vite |
-| UI Development | HTML, CSS |
-| Backend | Java, Spring Boot |
-| AI Service | Python, FastAPI |
-| Language Model | Qwen 2.5 1.5B |
-| AI Runtime | Ollama |
-| Machine Learning | Scikit-learn |
-| Data Processing | NumPy, Pandas, SciPy |
-| Database | MySQL |
-| Flowchart Visualization | React Flow |
-| Version Control | Git, GitHub |
+| Layer | Technology | Responsibility |
+|---|---|---|
+| Frontend | React, Vite, JavaScript | User interface and interactions |
+| Main Backend | Java, Spring Boot | Application logic and API handling |
+| AI Service | Python, FastAPI | AI processing and model integration |
+| Generative AI | Qwen 2.5 1.5B, Ollama | Possibility generation |
+| Machine Learning | Scikit-learn | Experimental classification |
+| Data Processing | NumPy, Pandas, SciPy | Data processing and analysis |
+| Database | MySQL | Persistent application data |
+| Visualization | React Flow | Interactive decision flowcharts |
 
 ---
 
 ## 🔄 Development Journey
 
-The project was developed through the following stages:
+Decision Helper was developed through several stages:
 
-### 1. Planning and Architecture
-- Identified the problem and defined project objectives.
-- Designed the multi-service architecture.
-- Separated the frontend, backend, and AI service.
-
-### 2. Frontend Development
-- Built the application interface using React and Vite.
-- Developed authentication screens.
-- Created the dashboard and decision creation workflow.
-- Implemented the possibilities exploration interface.
-- Developed interactive decision flowcharts.
-- Added decision history functionality.
-
-### 3. Backend Development
-- Developed the backend using Java and Spring Boot.
-- Organized application logic into controllers, services, repositories, models, and DTOs.
-- Implemented authentication and decision-related APIs.
-- Integrated MySQL using Spring Data JPA.
-
-### 4. AI Integration
-- Developed an independent Python service using FastAPI.
-- Integrated Ollama for local AI processing.
-- Connected the Qwen 2.5 1.5B model.
-- Implemented AI-generated decision possibilities.
-- Structured responses containing advantages, disadvantages, requirements, and risks.
-- Included an experimental machine-learning classification component.
-
-### 5. Database and Service Integration
-- Designed user and decision data models.
-- Connected the backend with MySQL.
-- Integrated the React frontend with backend APIs.
-- Connected the Java backend and Python AI service.
-- Integrated the AI service with the local language model.
-
-### 6. Version Control
-- Managed source code using Git.
-- Organized the project repository.
-- Prepared project documentation using GitHub README.
+1. **Problem Identification:** Identified the difficulty people face when evaluating multiple choices and uncertain outcomes.
+2. **Concept Development:** Started with the idea of a Decision Simulator and refined it into Decision Helper.
+3. **Requirement Planning:** Defined personal and professional decision scenarios and the core application requirements.
+4. **Frontend Development:** Built the interface using React and Vite.
+5. **Backend Development:** Implemented application services and APIs using Java and Spring Boot.
+6. **AI Integration:** Developed a Python FastAPI service and integrated local generative AI through Ollama.
+7. **Decision Analysis:** Added structured, rule-based evaluation and an experimental ML component.
+8. **Visualization:** Implemented interactive decision flowcharts.
+9. **Data Management:** Integrated MySQL and user-specific authentication.
+10. **Final Integration:** Connected the application components and refined the overall user experience.
 
 ---
 
@@ -169,6 +148,7 @@ The project was developed through the following stages:
 ```text
 Decision-Helper/
 │
+<<<<<<< HEAD
 <<<<<<< HEAD
 ├── frontend/
 │   └── React + Vite
@@ -183,30 +163,37 @@ Decision-Helper/
 =======
 ├── .github/
 │   └── workflows/
+=======
+├── frontend/
+│   └── src/
+│       ├── components/
+│       ├── pages/
+│       ├── services/
+│       ├── hooks/
+│       ├── App.jsx
+│       ├── App.css
+│       └── index.css
+>>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956
 │
 ├── backend-java/
-│   ├── src/
-│   │   ├── main/
-│   │   │   ├── java/com/decisionhelper/
-│   │   │   │   ├── config/
-│   │   │   │   ├── controller/
-│   │   │   │   ├── dto/
-│   │   │   │   ├── exception/
-│   │   │   │   ├── model/
-│   │   │   │   ├── repository/
-│   │   │   │   └── service/
-│   │   │   │
-│   │   │   └── resources/
-│   │   │       ├── static/
-│   │   │       ├── templates/
-│   │   │       └── application.properties
-│   │   │
-│   │   └── test/
-│   └── pom.xml
+│   └── src/main/
+│       ├── java/com/decisionhelper/
+│       │   ├── controller/
+│       │   ├── service/
+│       │   ├── repository/
+│       │   ├── model/
+│       │   ├── dto/
+│       │   ├── exception/
+│       │   └── config/
+│       └── resources/
+│
+├── ml-service/
+│   └── main.py
 │
 ├── docs/
 │   └── screenshots/
 │
+<<<<<<< HEAD
 ├── frontend/
 │   ├── public/
 │   ├── src/
@@ -218,6 +205,8 @@ Decision-Helper/
 │   └── requirements.txt
 >>>>>>> 253109e7cf82e52f8c21d920d3abc90d5a7a27b4
 │
+=======
+>>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956
 ├── .gitignore
 └── README.md
 ```
@@ -334,41 +323,32 @@ Decision Helper is an educational and decision-support project. Its AI-generated
 =======
 ---
 
-## 🧠 AI and Decision Analysis
-
-Decision Helper combines multiple approaches:
-
-- **Large Language Model Integration:** Uses Qwen 2.5 1.5B to generate possible decision scenarios.
-- **Rule-Based Evaluation:** Uses weighted criteria to compare alternatives.
-- **Machine Learning:** Includes an experimental classification component.
-
-The application aims to make decision exploration more structured and understandable. AI-generated suggestions are not guaranteed predictions.
-
----
-
 ## 🎯 Project Objectives
 
-- Combine AI and full-stack software engineering.
-- Make complex decisions easier to explore.
-- Present alternatives in a structured format.
-- Help users consider potential risks and benefits.
-- Demonstrate integration between Java and Python services.
+- Make complex decisions easier to understand.
+- Encourage users to explore alternatives before choosing.
+- Combine generative AI with structured decision analysis.
+- Present possibilities in an understandable visual format.
+- Provide a practical example of integrating Java, Python, AI, and machine learning in one application.
 
 ---
 
-## 🔮 Future Scope
+## 🚀 Future Scope
 
-- Deployment and cloud infrastructure integration.
-- Improved machine-learning models.
-- Advanced decision comparison.
-- Enhanced visualization.
-- Additional decision-analysis techniques.
+Potential future improvements include:
+
+- Advanced decision simulation and scenario comparison.
+- More sophisticated probabilistic analysis.
+- Personalized recommendations based on user preferences.
+- Improved decision visualization.
+- Additional AI models and evaluation techniques.
+- Cloud deployment and scalability improvements.
 
 ---
 
 ## ⚠️ Disclaimer
 
-Decision Helper is an educational decision-support application. AI-generated suggestions and analytical results are informational and should not be treated as guaranteed outcomes. Users remain responsible for their final decisions.
+Decision Helper is an informational decision-support tool. Its AI-generated possibilities and analytical outputs may be incomplete or inaccurate. They are not professional, financial, legal, or medical advice. Users remain responsible for evaluating alternatives and making their own decisions.
 
 ---
 >>>>>>> 253109e7cf82e52f8c21d920d3abc90d5a7a27b4
@@ -377,8 +357,8 @@ Decision Helper is an educational decision-support application. AI-generated sug
 
 **Tanu**
 
-B.Tech Computer Science and Engineering
 
+<<<<<<< HEAD
 <<<<<<< HEAD
 GitHub: [@tanusabharwal1-eng](https://github.com/tanusabharwal1-eng)
 
@@ -392,3 +372,10 @@ GitHub: [@tanusabharwal1-eng](https://github.com/tanusabharwal1-eng)
 
 *Built with React, Java, Python, and Artificial Intelligence.*
 >>>>>>> 253109e7cf82e52f8c21d920d3abc90d5a7a27b4
+=======
+**Areas of Interest:** Artificial Intelligence, Machine Learning, Software Development
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
+>>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956

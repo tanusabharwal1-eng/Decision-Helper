@@ -24,7 +24,6 @@ It combines Artificial Intelligence, rule-based analysis, machine learning conce
 |---|---|
 | ![History](docs/screenshots/history.png) | ![Authentication](docs/screenshots/authentication.png) |
 
----
 
 ## ✨ Key Features
 

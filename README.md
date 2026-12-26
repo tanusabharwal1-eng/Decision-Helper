@@ -48,19 +48,19 @@ The goal is not to make decisions on behalf of users, but to help them think thr
 ![Dashboard](docs/screenshots/Dashboard.png)
 
 ### Create a Decision
-[Create Decision](docs/screenshots/create-decision.png)
+![Create Decision](docs/screenshots/create-decision.png)
 
 ### AI-Generated Possibilities
-[AI-Generated Possibilities](docs/screenshots/possibilities.png)
+![AI-Generated Possibilities](docs/screenshots/possibilities.png)
 
 ### Decision Flowchart
-[Decision Flowchart](docs/screenshots/flowchart.png)
+![Decision Flowchart](docs/screenshots/flowchart.png)
 
 ### Decision History
-[Decision History](docs/screenshots/history.png)
+![Decision History](docs/screenshots/history.png)
 
 ### User Authentication
-[User Authentication](docs/screenshots/authentication.png)
+![User Authentication](docs/screenshots/authentication.png)
 
 
 

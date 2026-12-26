@@ -1,0 +1,130 @@
+
+.flowchart-section {
+  margin-top: 28px;
+  color: #292321;
+}
+
+.flowchart-heading {
+  margin-bottom: 16px;
+}
+
+.flowchart-eyebrow {
+  color: #986d35;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.flowchart-heading h2 {
+  margin: 7px 0;
+  color: #49232f;
+}
+
+.flowchart-heading p {
+  color: #817773;
+  font-size: 14px;
+}
+
+.flowchart-canvas {
+  height: 470px;
+  width: 100%;
+  overflow: hidden;
+  border: 1px solid #e8ded2;
+  border-radius: 16px;
+  background: #fbf8f3;
+}
+
+.decision-node {
+  min-width: 190px;
+  max-width: 230px;
+  padding: 16px;
+  border: 1px solid #d9c5a7;
+  border-radius: 13px;
+  background: #fffdf9;
+  box-shadow: 0 5px 18px #38232b12;
+}
+
+.decision-node.start {
+  background: #49232f;
+  color: #fff8ed;
+  border-color: #49232f;
+}
+
+.decision-node.option {
+  border-top: 4px solid #b28a50;
+}
+
+.decision-node p {
+  margin-top: 8px;
+  color: #817773;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.decision-node.start p {
+  color: #eadccf;
+}
+
+.decision-node button {
+  margin-top: 12px;
+  padding: 8px 11px;
+  border: 0;
+  border-radius: 8px;
+  background: #49232f;
+  color: white;
+  font-size: 12px;
+}
+
+.flowchart-details {
+  position: relative;
+  margin-top: 16px;
+  padding: 22px;
+  border: 1px solid #e8ded2;
+  border-radius: 14px;
+  background: #fffdf9;
+}
+
+.flowchart-details h3 {
+  color: #49232f;
+  margin-bottom: 8px;
+}
+
+.flowchart-details > p {
+  color: #746963;
+  margin-bottom: 18px;
+}
+
+.flowchart-close {
+  float: right;
+  border: 0;
+  background: transparent;
+  color: #986d35;
+  cursor: pointer;
+}
+
+.flowchart-detail-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.flowchart-detail-grid h4 {
+  margin-bottom: 8px;
+  color: #986d35;
+}
+
+.flowchart-detail-grid p {
+  margin: 6px 0;
+  color: #665c57;
+  font-size: 13px;
+}
+
+@media (max-width: 600px) {
+  .flowchart-canvas {
+    height: 390px;
+  }
+
+  .flowchart-detail-grid {
+    grid-template-columns: 1fr;
+  }
+}

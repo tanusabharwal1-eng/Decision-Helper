@@ -219,7 +219,7 @@ Decision Helper is an educational decision-support application. AI-generated sug
 
 **Tanu**
 
-B.Tech Computer Science and Engineering
+
 
 [GitHub Profile](https://github.com/tanusabharwal1-eng)
 

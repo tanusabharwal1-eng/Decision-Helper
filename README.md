@@ -45,7 +45,7 @@ The goal is not to make decisions on behalf of users, but to help them think thr
 ## 📸 Application Screenshots
 
 ### Dashboard
-[Dashboard](docs/screenshots/Dashboard.png)
+![Dashboard](docs/screenshots/Dashboard.png)
 
 ### Create a Decision
 [Create Decision](docs/screenshots/create-decision.png)

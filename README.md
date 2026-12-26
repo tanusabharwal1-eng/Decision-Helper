@@ -32,39 +32,37 @@ Decision Helper combines Artificial Intelligence, rule-based analysis, and struc
 ## 🏗️ Project Architecture
 
 The application follows a multi-service architecture.
-=======
+
 ### AI-Powered Decision Support System
-=======
 **An AI-powered decision-support application that helps people explore possibilities, compare alternatives, and make more informed decisions.**
->>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956
+
 
 Decision Helper is a hybrid AI-powered application designed to simplify complex personal and professional decisions. It uses AI-generated possibilities, structured analysis, rule-based evaluation, and visual decision flowcharts to help users understand different paths before making a choice.
 
 The goal is not to make decisions on behalf of users, but to help them think through their options with greater clarity.
 
----
 
 ## 📸 Application Screenshots
 
 ### Dashboard
-![Dashboard](docs/screenshots/Dashboard.png)
+[Dashboard](docs/screenshots/Dashboard.png)
 
 ### Create a Decision
-![Create Decision](docs/screenshots/create-decision.png)
+[Create Decision](docs/screenshots/create-decision.png)
 
 ### AI-Generated Possibilities
-![AI-Generated Possibilities](docs/screenshots/possibilities.png)
+[AI-Generated Possibilities](docs/screenshots/possibilities.png)
 
 ### Decision Flowchart
-![Decision Flowchart](docs/screenshots/flowchart.png)
+[Decision Flowchart](docs/screenshots/flowchart.png)
 
 ### Decision History
-![Decision History](docs/screenshots/history.png)
+[Decision History](docs/screenshots/history.png)
 
 ### User Authentication
-![User Authentication](docs/screenshots/authentication.png)
+[User Authentication](docs/screenshots/authentication.png)
 
----
+
 
 ## ✨ Key Features
 
@@ -76,8 +74,6 @@ The goal is not to make decisions on behalf of users, but to help them think thr
 - **User Authentication:** Provides individual user accounts.
 - **Hybrid Architecture:** Combines Java backend services with a Python-based AI service.
 - **Privacy-Oriented Design:** Uses user-specific records and authentication mechanisms.
-
----
 
 ## 🧠 AI Implementation
 
@@ -122,7 +118,6 @@ The application follows a multi-service architecture.
 | Database | MySQL | Persistent application data |
 | Visualization | React Flow | Interactive decision flowcharts |
 
----
 
 ## 🔄 Development Journey
 
@@ -142,13 +137,11 @@ Decision Helper was developed through several stages:
 ---
 
 ## 📂 Project Structure
->>>>>>> 253109e7cf82e52f8c21d920d3abc90d5a7a27b4
+
 
 ```text
 Decision-Helper/
 │
-<<<<<<< HEAD
-<<<<<<< HEAD
 ├── frontend/
 │   └── React + Vite
 │
@@ -159,10 +152,8 @@ Decision-Helper/
 │   └── Python + FastAPI
 │
 ├── docs/
-=======
 ├── .github/
 │   └── workflows/
-=======
 ├── frontend/
 │   └── src/
 │       ├── components/
@@ -172,7 +163,7 @@ Decision-Helper/
 │       ├── App.jsx
 │       ├── App.css
 │       └── index.css
->>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956
+>
 │
 ├── backend-java/
 │   └── src/main/
@@ -192,7 +183,6 @@ Decision-Helper/
 ├── docs/
 │   └── screenshots/
 │
-<<<<<<< HEAD
 ├── frontend/
 │   ├── public/
 │   ├── src/
@@ -202,15 +192,10 @@ Decision-Helper/
 ├── ml-service/
 │   ├── main.py
 │   └── requirements.txt
->>>>>>> 253109e7cf82e52f8c21d920d3abc90d5a7a27b4
-│
-=======
->>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956
 ├── .gitignore
 └── README.md
 ```
 
-<<<<<<< HEAD
 ### How It Works
 
 1. The user interacts with the React frontend.
@@ -219,79 +204,6 @@ Decision-Helper/
 4. Ollama runs the Qwen model locally to generate decision possibilities.
 5. MySQL stores application data.
 
-## ⚙️ Installation and Setup
-
-### Prerequisites
-
-Install the following:
-
-- Node.js and npm
-- Java JDK
-- Maven
-- Python
-- MySQL
-- Ollama
-- Git
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/tanusabharwal1-eng/Decision-Helper.git
-cd Decision-Helper
-```
-
-### 2. Configure the Database
-
-Create a MySQL database:
-
-```sql
-CREATE DATABASE decision_helper;
-```
-
-Configure your database connection in:
-
-`backend-java/src/main/resources/application.properties`
-
-Set the database password through an environment variable named `DB_PASSWORD`. Do not hardcode credentials in the repository.
-
-### 3. Start the Python AI Service
-
-```bash
-cd ml-service
-pip install fastapi uvicorn requests scikit-learn numpy pandas scipy
-python -m uvicorn main:app --reload --port 8000
-```
-
-### 4. Start the Local AI Model
-
-Install Ollama and download the model:
-
-```bash
-ollama pull qwen2.5:1.5b
-```
-
-Ensure Ollama is running locally.
-
-### 5. Start the Java Backend
-
-Open another terminal:
-
-```bash
-cd backend-java
-mvn spring-boot:run
-```
-
-### 6. Start the React Frontend
-
-Open another terminal:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open the local frontend URL displayed by Vite in your terminal.
 
 ## 🧠 AI and Decision Analysis
 
@@ -319,62 +231,25 @@ The objective of Decision Helper is to make decision exploration more structured
 ## ⚠️ Disclaimer
 
 Decision Helper is an educational and decision-support project. Its AI-generated suggestions and analytical outputs are not guarantees of future outcomes. Users remain responsible for their final decisions.
-=======
----
 
-## 🎯 Project Objectives
 
-- Make complex decisions easier to understand.
-- Encourage users to explore alternatives before choosing.
-- Combine generative AI with structured decision analysis.
-- Present possibilities in an understandable visual format.
-- Provide a practical example of integrating Java, Python, AI, and machine learning in one application.
-
----
-
-## 🚀 Future Scope
-
-Potential future improvements include:
-
-- Advanced decision simulation and scenario comparison.
-- More sophisticated probabilistic analysis.
-- Personalized recommendations based on user preferences.
-- Improved decision visualization.
-- Additional AI models and evaluation techniques.
-- Cloud deployment and scalability improvements.
-
----
-
-## ⚠️ Disclaimer
-
-Decision Helper is an informational decision-support tool. Its AI-generated possibilities and analytical outputs may be incomplete or inaccurate. They are not professional, financial, legal, or medical advice. Users remain responsible for evaluating alternatives and making their own decisions.
-
----
->>>>>>> 253109e7cf82e52f8c21d920d3abc90d5a7a27b4
 
 ## 👩‍💻 Developer
 
 **Tanu**
 
 
-<<<<<<< HEAD
-<<<<<<< HEAD
 GitHub: [@tanusabharwal1-eng](https://github.com/tanusabharwal1-eng)
 
----
 
 *Built with Java, Python, React, and AI.*
-=======
+
 [GitHub Profile](https://github.com/tanusabharwal1-eng)
 
----
-
 *Built with React, Java, Python, and Artificial Intelligence.*
->>>>>>> 253109e7cf82e52f8c21d920d3abc90d5a7a27b4
-=======
+
+
 **Areas of Interest:** Artificial Intelligence, Machine Learning, Software Development
 
----
-
 ⭐ If you find this project interesting, consider giving the repository a star!
->>>>>>> 06ae0bbcfe98d49e1843bc1a15fbed6ec30d1956
+
